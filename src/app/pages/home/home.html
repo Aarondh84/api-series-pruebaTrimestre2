@@ -1,0 +1,8 @@
+<h2>Listado de Series</h2>
+
+<div *ngFor="let s of series">
+  <h3>{{ s.title }}</h3>
+  <p>Canal: {{ s.channel }}</p>
+  <p>Rating: {{ s.rating }}</p>
+  <hr>
+</div>

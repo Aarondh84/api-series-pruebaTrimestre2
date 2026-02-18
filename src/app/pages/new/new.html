@@ -1,0 +1,15 @@
+<h2>Nueva Serie</h2>
+
+<form [formGroup]="form" (ngSubmit)="submit()">
+
+  <input placeholder="Título" formControlName="title">
+  <input placeholder="Canal" formControlName="channel">
+  <input type="number" placeholder="Rating" formControlName="rating">
+
+  <button type="submit" [disabled]="form.invalid">
+    Crear
+  </button>
+
+</form>
+
+<p *ngIf="message">{{ message }}</p>
